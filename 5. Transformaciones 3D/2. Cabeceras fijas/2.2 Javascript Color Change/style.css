@@ -1,0 +1,710 @@
+/* ATRIBUCIONES y INSPIRACION:
+Icons8: https://icons8.com/icon/3Lwph8AL1eFz/dota-2Icons8
+UHD4K Wallpaper: https://www.uhdpaper.com/
+Dota 2: https://www.dota2.com/home
+Valve:https://www.valvesoftware.com/es/
+League Of Legends: https://www.leagueoflegends.com/es-es/
+Idealista: https://www.idealista.com/
+*/
+
+:root {
+    --black: rgb(19, 20, 20);
+    --white: rgb(222, 236, 236);
+    --firstColor: #6a6aec;
+    --secondColor: #3655b3;
+    --thirdColor:#b4f1f3;
+}
+
+/* FUENTES */
+.jost-regular {
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+  }
+.figtree-thin {
+    font-family: "Figtree", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+  }
+.crimson-text-regular {
+    font-family: "Crimson Text", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+
+
+/* ETIQUETAS BASICAS */  
+html {
+    font-size: 1em;
+}
+* {
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+}
+body {
+    background: var(--white);
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 7rem 62em 7rem 1fr;
+}
+
+/* HEADER */
+
+.header {
+    display: grid;
+    grid-template-columns: repeat(3, 12em);
+    grid-column: 1 / -1;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    font-size: 1.5em;
+    background: rgba(93, 101, 226, .3);
+    color: var(--white);
+    font-family: "Figtree";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    transition: all .5s ease-in-out;
+}
+
+.header.scroll {
+    background: rgba(93, 101, 226, 1);
+}
+
+.headElm {
+    height: 4em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 400;
+    transition: all .4s;
+    cursor: pointer;
+}
+.headElm:hover {
+    background: var(--thirdColor);
+    color: var(--firstColor);
+}
+.headElm img {
+    object-fit: cover;
+    width: 4.5em;
+    filter: invert(1);
+}
+.headElm img:hover {
+    filter: invert(1) sepia(1) saturate(7) hue-rotate(180deg) brightness(0.5) contrast(2);
+}
+
+
+
+/* WEBSITE BACKGROUND */
+.headBckg {
+    height: 100vh;
+    grid-column: 1 / -1;
+    position: relative;
+    overflow: hidden;
+}
+.headBckg video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.headBckg img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.headBckg::before {  /*box-shadow del background*/
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    box-shadow: inset 0px -100px 40px -50px var(--white);
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+
+/* PRESENTACION DE LA PAGINA */
+.presentation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 0;
+    padding: 5em 6em 1em 6em;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.dota2Text {
+    width: 65%;
+}
+.dota2Download {
+    width: 35%;
+    align-content: center;
+}
+.dota2News {
+    width: 100%;
+}
+
+/* TITLE THIN AND BOLD */
+.titleThin {
+    margin: 0px;
+    font-family: "Figtree";
+    font-weight: 400;
+    font-size: 5em;
+    color: var(--thirdColor);
+    text-shadow: 3px 3px var(--black);
+}
+.titleBold {
+    font-family: "Figtree";
+    font-weight: 700;
+    font-size: 5em;
+    color: var(--thirdColor);
+    line-height: 2%;
+    text-shadow: 3px 3px var(--black);
+}
+
+/* STEAM BUTTOM*/
+.downloadButtom {
+    display: flex;
+    width: 260px;
+    height: 75px;
+    border: solid var(--white) 3px;
+    border-radius: 6px;
+    animation: floatDiv 3.5s infinite ease-in-out alternate;
+    background-color: rgba(187, 187, 187, 0.4);
+    cursor: pointer;
+}
+.steamIcon {
+    padding: 15px;
+    width: 80px;
+}
+.steamIcon img {
+    filter: brightness(100%);
+}
+.steamText {
+    color: var(--white);
+    line-height: 2px;
+    font-family: "Figtree";
+    text-shadow: 1px 1px var(--black);
+}
+.steamText h3 {
+    font-size: 1.3em;
+}
+.steamText h4 {
+    font-size: .9em;
+    font-weight: 400;
+    color: rgb(214, 214, 214);
+}
+
+/* NEWS */
+.dota2News {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 1;
+}
+.news {
+    flex-basis: 22em;
+    height: 14em;
+    margin: 0px 15px 0px 15px;
+    border: solid var(--white) 1px;
+    cursor: pointer;
+}
+
+
+/* MAIN 1 & MAIN 2 */
+main {
+    padding: 6em 0;
+    grid-column: 2 / -2;
+    display: flex;
+}
+.mainImg1 {
+    width: calc(60% - 4em);
+    object-fit: cover;
+    object-position: center;
+}
+.mainImg2 {
+    width: calc(55% - 4em);
+    object-fit: cover;
+    object-position: center;
+}
+main img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    box-shadow: 3px 3px 3px rgba(56, 56, 56, .5);
+}
+.mainTheme h2{
+    margin-bottom: 1.6em;
+    font-size: 2em;
+    font-family: "Jost";
+}
+.mainTheme p{
+    font-size: 1.4em;
+    font-weight: 100;
+    font-family: "Figtree";
+}
+.mainTheme1 {
+    padding-right: 1.5em;
+    margin: 0px 0px 0em 4em;
+    box-shadow: inset -3px -3px var(--black);
+    width: 40%;
+    transition: all .6s ease-in-out;
+}
+.mainTheme1:hover {
+    box-shadow: inset -3px -3px var(--black),
+                6px 6px rgb(255, 255, 255),
+                12px 12px var(--black),
+                18px 18px rgb(255, 255, 255),
+                24px 24px var(--black);
+}
+.mainTheme2 {
+    padding-left: 1.5em;
+    margin: 0px 5em 0px 0px;
+    box-shadow: inset 3px -3px var(--black);
+    width: 45%;
+    transition: all .6s ease-in-out;
+}
+.mainTheme2:hover {
+    box-shadow: inset 3px -3px var(--black),
+                -6px 6px rgb(255, 255, 255),
+                -12px 12px var(--black),
+                -18px 18px rgb(255, 255, 255),
+                -24px 24px var(--black);
+}
+
+
+
+/* TEXT SECTION */
+section {
+    background: rgb(185, 215, 219);
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: auto 5rem 60em 5rem auto;
+    padding-bottom: 4em;
+}
+.competitiveTitle {
+    grid-column: 2 / -2;
+    text-align: center;
+}
+.competitiveTitle h2 {
+    font-size: 5em;
+    font-family: "Crimson Text";
+    font-weight: 400;
+}
+.competitiveText {
+    grid-column: 3 / -3;
+}
+.competitiveText p {
+    font-size: 1.4em;
+    font-weight: 100;
+    font-family: "Figtree";
+}
+
+
+
+/* 1 / -1 DASH IMAGE*/
+.dashImage {
+    grid-column: 1 / -1;
+}
+.dashImage img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+/* HEROES */
+/* HEROE TITLE */
+.heroeTitle {
+    padding: 5em 0px 2em 0px;
+    grid-column: 3 / -3;
+    text-align: center;
+    font-family: "Jost";
+    color: var(--black);
+    line-height: 0.4em;
+    margin-bottom: 0px;
+}
+.heroeTitle h3 {
+    font-size: 5em;
+    text-decoration: underline;
+    text-decoration-color: var(--secondColor);
+}
+.heroeTitle h4 {
+    font-size: 1.3em;
+    font-weight: 400;
+    text-decoration: overline 2px;
+    text-decoration-color: var(--secondColor);
+}
+
+
+
+/* HEROES DIVS */
+.heroes {
+    grid-column: 2 / -2;
+    display: grid;
+    grid-gap: 3em 2em ;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-auto-rows: 1fr;
+    margin-bottom: 6em;
+}
+.heroeDiv {
+    max-height: 500px;
+    background: var(--secondColor);
+    overflow: hidden;
+}
+.heroeImg {
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.heroeDiv img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: all 0.3s;
+}
+.heroeDiv img:hover {
+    width: 110%;
+}
+.heroeName {
+    background-color: var(--secondColor);
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    padding: 0px 0px 0px 1em;
+    color: var(--white);
+    font-family: "Jost";
+    font-size: 1.1em;
+    color: var(--white);
+    box-shadow: inset 10px 0px rgb(67, 32, 163);
+    transition: all 0.8s;
+}
+.heroeName:hover {
+    box-shadow: inset 550px 0px rgb(61, 28, 153);
+}
+
+
+
+/* FOOTER */
+footer {
+    grid-column: 1 / -1;
+    background-color: var(--firstColor);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-bottom: 0.3em solid var(--secondColor);
+}
+
+.socialMedia {
+    width: 100%;
+    margin-top: 3em;
+    display: flex;
+    justify-content: center;
+}
+.socialIcon {
+    margin: 0px 15px;
+    cursor: pointer;
+    width: 40px;
+}
+.socialIcon img {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.companies {
+    border-top: solid 1px var(--white);
+    border-color: var(--secondColor);
+    width: 100%;
+    margin-top: 1.7em;
+    display: flex;
+    justify-content: center;
+}
+.companyIcon {
+    margin: 0px 15px;
+    cursor: pointer;
+    width: 50px;
+}
+.companyIcon img {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: invert(1);
+}
+.dotaCompany {
+    width: 70px;
+}
+.Acompany {
+    margin-top: 10px;
+}
+
+.rights {
+    border-top: solid 1px var(--white);
+    margin: 2em 0px 0.2em 0px;
+    text-align: center;
+}
+.rights h5 {
+    font-family: "Figtree";
+    color: var(--white);
+    font-weight: 200;
+}
+
+
+
+/* PRESENTATION THINGS */
+/* MAIN BUTTOMS */
+.buttom {
+    text-align: center;
+    align-items: center;
+    margin: 3em 0px 3em 0px;
+    background: var(--secondColor);
+    color: var(--white);
+    border-radius: 6px;
+    width: 65%;
+    padding: .2em;
+    box-shadow: inset -3px -3px var(--black),
+                inset 3px 3px var(--white);
+    transition: all .5s ease-in-out;
+}
+.buttom:hover {
+    box-shadow: inset -3px -3px var(--black),
+                inset 3px 3px var(--black);
+    
+    color: #3655b3;
+    background-color: var(--thirdColor);
+}
+
+
+/* ANIMATIONS */
+@keyframes floatDiv {
+    from {
+        transform: translate(0px, 0px);
+        box-shadow: 0px 15px 30px rgb(87, 136, 228);    
+    }
+    to {
+        transform: translate(-0px, -100px);
+        box-shadow: 0px -15px 30px rgb(231, 208, 76);   
+    }
+}
+
+
+
+/* MEDIA QUERIES */
+@media (max-width: 1250px) {
+    body {
+        grid-template-columns: 1fr 4rem 40em 4rem 1fr;
+    }
+
+    /* MAIN */
+    main {
+        grid-column: 2 / -2;
+        padding: 3em 0px 3em 0px;
+    }
+    .mainTheme h2{
+        margin-bottom: 0px;
+        font-size: 1.3em;
+        font-family: "Jost";
+    }
+    .mainTheme p{
+        font-size: 1.1em;
+        font-weight: 100;
+        font-family: "Figtree";
+    }
+    .buttom {
+        margin: 1em 0px 1em 0px;
+        border-radius: 4px;
+        padding: .1em;
+    }
+
+
+    /* COMPETITIVE TEXT */
+    section {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1rem 1.5rem auto 1.5rem 1rem;
+    }
+    .competitiveTitle {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
+    .competitiveTitle h2 {
+        font-size: 3.5em;
+    }
+    .competitiveText p {
+        font-size: 1.2em;
+    }
+
+    /* NEWS */
+    .news {
+        flex-basis: 16em;
+        height: 11em;
+        margin: 0px 12px 0px 12px;
+    }
+    .dota2News {
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        z-index: 1;
+    }
+    
+    /* PRESENTACION DE LA PAGINA */
+    .presentation {
+        padding-top: 12em;
+    }
+
+    .titleThin {
+        font-weight: 300;
+        font-size: 3em;
+        color: var(--thirdColor);
+        text-shadow: 3px 3px var(--black);
+    }
+    .titleBold {
+        font-weight: 600;
+        font-size: 3em;
+        color: var(--thirdColor);
+        line-height: 2%;
+        text-shadow: 3px 3px var(--black);
+    }
+}
+
+@media (max-width: 890px) {
+    body {
+        grid-template-columns: 1rem 1.5rem auto 1rem 1.5rem;
+    }
+
+    /* HEADER */
+    .header {
+        grid-template-columns: repeat(3, 6em);
+        font-size: 1.2em;
+    }
+    .headElm img {
+        width: 4em;
+    }
+
+    /*HEAD BCKG*/
+    .presentation {
+        padding: 2em 1em 1em 1em;
+    }
+    .dota2Text {
+        width: 100%;
+        text-align: center;
+    }
+    .dota2Download {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .downloadButtom {
+        animation: none;
+    }  
+
+    /* NEWS */
+    .news {
+        flex-basis: 12em;
+        height: 8em;
+        margin: 0px 10px 0px 10px;
+    }
+
+    /* MAIN */
+    main {
+        padding: 2em 0;
+        grid-column: 3 / -3;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .mainImg1 {
+        width: 100%;
+    }
+    .mainImg2 {
+        width: 100%;
+    }
+    main img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        box-shadow: 3px 3px 3px rgba(56, 56, 56, .5);
+    }
+    .mainTheme h2{
+        margin-bottom: 1em;
+    }
+    .mainTheme1 {
+        padding-right: 0;
+        margin: 0;
+        width: 100%;
+    }
+    .mainTheme1:hover {
+        box-shadow: inset -3px -3px var(--black),
+                    6px 6px rgb(255, 255, 255),
+                    12px 12px var(--black);
+    }
+    .mainTheme2 {
+        padding-left: 1.5em;
+        margin: 0;
+        width: 100%;
+    }
+    .mainTheme2:hover {
+        box-shadow: inset 3px -3px var(--black),
+                    -6px 6px rgb(255, 255, 255),
+                    -12px 12px var(--black);
+    }
+    .competitiveTitle h2 {
+        font-size: 2em;
+    }
+
+    /* HEROES */
+    /* HEROE TITLE */
+    .heroeTitle {
+        padding: 2em 0px 2em 0px;
+        line-height: 0;
+    }
+    .heroeTitle h3 {
+        font-size: 3.5em;
+    }
+    /* HEROES DIVS */
+    .heroes {
+        grid-gap: 1.5em 1em;
+        grid-template-columns: repeat(auto-fill, minmax(125px, 1fr));
+    }
+    .heroeDiv {
+        max-height: 400px;
+    }
+    .heroeDiv img:hover {
+        width: inherit;
+    }
+    .heroeName {
+        font-size: 0.8em;
+    }
+    .heroeName:hover {
+        box-shadow: inset 550px 0px rgb(61, 28, 153);
+    }
+}
+
+
+/* 640px */
+@media (max-width: 640px) {
+    .news {
+        flex-basis: 8em;
+        height: 7em;
+        margin: 0px 10px 0px 10px;
+    }
+}

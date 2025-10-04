@@ -1,0 +1,178 @@
+:root {
+    --main1Pos: 0;
+    --main1Opa: 0;
+    --main2Pos: 0;
+    --main2Opa: 0;
+    --pTranslate1: 0;
+    --pTranslate2: 0;
+    --pOpa1: 0;
+    --pOpa2: 0;
+    --h2TextAnimOpa: 0;
+    --h2TextAnimPos: 0;
+    --dashImgPos: 0;
+    --heroeOpa1:0;
+    --heroeOpa2:0;
+    --heroePos1:0;
+    --heroePos2:0;
+
+    --heroe1Opa:0;
+    --heroe2Opa:0;
+    --heroe3Opa:0;
+    --heroe4Opa:0;
+    --heroe5Opa:0;
+    --heroe6Opa:0;
+    --heroe7Opa:0;
+    --heroe8Opa:0;
+
+    --heroe1Pos:0;
+    --heroe2Pos:0;
+    --heroe3Pos:0;
+    --heroe4Pos:0;
+    --heroe5Pos:0;
+    --heroe6Pos:0;
+    --heroe7Pos:0;
+    --heroe8Pos:0;
+}
+
+.h2Anim1 {
+    opacity: var(--main1Opa);
+    transform: translateY(var(--main1Pos));
+}
+.h2Anim2 {
+    opacity: var(--main2Opa);
+    transform: translateY(var(--main2Pos));
+}
+.pAnim1 {
+    opacity: var(--pOpa1);
+    transform: translateY(var(--pTranslate1));
+}
+.pAnim2 {
+    opacity: var(--pOpa2);
+    transform: translateY(var(--pTranslate2));
+}
+
+.h2TextAnim {
+    opacity: var(--h2TextAnimOpa);
+    transform: translateY(var(--h2TextAnimPos));
+}
+
+.dashImage img{
+    transform: translateY(var(--dashImgPos));
+}
+
+.heroeTitleAnim1 {
+    opacity: var(--heroeOpa1);
+    transform: translateX(var(--heroePos1));
+}
+.heroeTitleAnim2 {
+    opacity: var(--heroeOpa2);
+    transform: translateX(var(--heroePos2));
+}
+
+
+
+.heroeAnim1 {
+    opacity: var(--heroe1Opa);
+    transform: translateY(var(--heroe1Pos));
+}
+.heroeAnim2 {
+    opacity: var(--heroe2Opa);
+    transform: translateY(var(--heroe2Pos));
+}
+.heroeAnim3 {
+    opacity: var(--heroe3Opa);
+    transform: translateY(var(--heroe3Pos));
+}
+.heroeAnim4 {
+    opacity: var(--heroe4Opa);
+    transform: translateY(var(--heroe4Pos));
+}
+.heroeAnim5 {
+    opacity: var(--heroe5Opa);
+    transform: translateY(var(--heroe5Pos));
+}
+.heroeAnim6 {
+    opacity: var(--heroe6Opa);
+    transform: translateY(var(--heroe6Pos));
+}
+.heroeAnim7 {
+    opacity: var(--heroe7Opa);
+    transform: translateY(var(--heroe7Pos));
+}
+.heroeAnim8 {
+    opacity: var(--heroe8Opa);
+    transform: translateY(var(--heroe8Pos));
+}
+
+@media (max-width: 890px) {
+    .h2Anim1 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    .h2Anim2 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    .pAnim1 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    .pAnim2 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    
+    .h2TextAnim {
+        opacity: inherit;
+        transform: inherit;
+    }
+    
+    .dashImage img{
+        opacity: inherit;
+        transform: inherit;
+    }
+    
+    .heroeTitleAnim1 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    .heroeTitleAnim2 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    
+    
+    
+    .heroeAnim1 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    .heroeAnim2 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    .heroeAnim3 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    .heroeAnim4 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    .heroeAnim5 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    .heroeAnim6 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    .heroeAnim7 {
+        opacity: inherit;
+        transform: inherit;
+    }
+    .heroeAnim8 {
+        opacity: inherit;
+        transform: inherit;
+    }
+}

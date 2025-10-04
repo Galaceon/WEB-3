@@ -1,0 +1,62 @@
+:root {
+    --gap: 20px;
+    --cols12: repeat(12, minmax(0, 1fr));
+    --cols6: repeat(6, minmax(0, 1fr))
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: rgb(51, 44, 44);
+}
+
+.contenedor {
+    padding: 2em 18em;
+    display: grid;
+    grid-gap: var(--gap);
+    grid-template-columns: var(--cols12)
+}
+
+.elm1 {
+    grid-column: span 2;
+}
+
+.elm2 {
+    grid-column: span 9;
+}
+
+.elm4 {
+    padding: 1.3em 0;
+    grid-column: span 6;
+    display: grid;
+    grid-template-columns: var(--cols6);
+    grid-gap: var(--gap);
+}
+
+
+.subElm1 {
+    grid-column: 2 / 3;
+}
+
+
+
+
+.box {
+    padding: 1em;
+    background: rgb(226, 226, 80);
+    border: solid black 2px;
+    border-radius: 12px;
+    text-align: center;
+    align-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.3em;
+}
+
+.subBox {
+    background: rgb(230, 230, 110);
+    border-right: black 1px solid;
+    border-bottom: black 1px solid;
+    padding: 1em;
+}

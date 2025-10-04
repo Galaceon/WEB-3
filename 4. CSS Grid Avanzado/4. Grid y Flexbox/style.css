@@ -1,0 +1,53 @@
+:root {
+    --paddBig: 1.3em 12em;
+    --paddLit: 1.3em 2em;
+    --fontSz: 1.3em;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: rgb(73, 62, 62);
+}
+
+div {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenedor1 {
+    padding: var(--paddBig);
+    display: grid;
+    grid-gap: 2em;
+    grid-template-columns:repeat(auto-fill, minmax(0, 300px));
+    grid-auto-rows: 1fr;
+    justify-content: space-evenly;
+}
+
+.contenedor2 {
+    padding: var(--paddBig);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.box1 {
+    padding: var(--paddLit);
+    font-size: var(--fontSz);
+    text-align:center;
+    background: rgb(219, 219, 70);
+    border: solid 2px rgb(0, 0, 0);
+}
+
+.box2 {
+    padding: var(--paddLit);
+    font-size: var(--fontSz);
+    text-align:center;
+    background: rgb(103, 35, 112);
+    border: solid 2px rgb(221, 206, 206);
+    color: rgb(221, 206, 206);
+
+    flex-basis: 300px;
+    margin: 0px 2em 0px;
+}

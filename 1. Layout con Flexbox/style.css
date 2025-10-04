@@ -1,0 +1,189 @@
+.montserrat-regular {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+}
+.nunito-regular {
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+:root {
+    --white: rgb(240, 221, 221);
+    --black: rgb(17, 17, 17);
+    --title: rgb(234, 237, 243);
+    --green: rgb(55, 209, 55);
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    width: 100%;
+}
+
+h1 {
+    font-family: "Montserrat", sans-serif;
+    color: var(--title);
+    font-size: 6em;
+    box-shadow: 0px 0px 0px 1px var(--white);
+    text-shadow: 2px 2px 2px var(--black);
+}
+
+h2 {
+    font-family: "Montserrat", sans-serif;
+    color: var(--title);
+    font-size: 3em;
+    font-weight: 300;
+    text-shadow: 2px 2px 2px var(--black);
+}
+
+.cabecera {
+    position: relative;
+    width: 100%;
+}
+
+.headImg {
+    height: 100vh;
+    width: 100%;
+}
+
+.headImg img {
+    object-fit: cover;
+    object-position: center bottom;
+    height: 100%;
+    width: 100%;
+    filter: brightness(.8) grayscale(15%);
+}
+
+.headTitle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    align-content: center;
+    text-align: center;
+}
+
+.subTitle {
+    text-align: center;
+    color: var(--green);
+    margin-bottom: .5em;
+}
+
+.columnTitle {
+    margin: 5.5em auto 1em auto;
+}
+.columnTitle::first-letter {
+    initial-letter: 1.1;
+}
+
+.articulo_entradilla {
+    margin: 0em auto 5em auto;
+    max-width: 58em;
+    font-family: "Nunito", sans-serif;
+    font-size: 1.3em;
+    line-height: 1.6;
+    padding: 0 2em;
+    column-count: 3;
+    column-gap: 2em;
+    column-rule: thick solid var(--green);
+}
+
+.articulo {
+    margin: 5em auto;
+    max-width: 42em;
+    font-family: "Nunito", sans-serif;
+    font-size: 1.2em;
+    line-height: 1.5;
+    padding: 0 2.5em;
+}
+article::first-letter {
+    initial-letter: 1.2;
+}
+
+.photo_1 {
+    width: 20em;
+    height: 20em;
+    border-radius: 50%;
+    float: right;
+    margin-right: -10em;
+    shape-outside: circle(50%) border-box;
+}
+
+.photo_1 img{
+    object-fit: cover;
+    object-position: center;
+    width: 20em;
+    height: 20em;
+    border-radius: 50%;
+}
+
+.photo_2 {
+    width: 25em;
+    height: 20em;
+    float: left;
+    margin-left: -12em;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    shape-outside: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) border-box;
+    shape-margin: .6em;
+}
+
+.photo_2 img {
+    object-fit: cover;
+    object-fit: center;
+    width: 25em;
+    height: 20em;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+
+@media (max-width: 550px) {
+    h1 {
+        font-size: 4em;
+    }
+    h2 {
+        font-size: 2.5em;
+        font-weight: 400;
+    }
+    .articulo {
+        padding: 0 1.5em;
+        font-size: 1.1em;
+    }
+    .articulo_entradilla {
+        column-count: 1;
+        font-size: 1.2em;
+    }
+    .photo_1 {
+        float: none;
+        margin: 0em auto 2em auto;
+        width: 14em;
+        height: 14em;
+    }
+    .photo_1 img {
+        width: 14em;
+        height: 14em;
+    }
+    .photo_2 {
+        float: none;
+        margin: .7em auto 1em auto;
+        width: 19em;
+        height: 14em;
+    }
+    .photo_2 img {
+        width: 19em;
+        height: 14em;
+    }
+}

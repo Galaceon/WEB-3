@@ -1,0 +1,31 @@
+:root {
+  --color: rgb(68, 176, 226);
+}
+
+.cabecera {
+  --color: rgb(41, 140, 206);
+  background: var(--color);
+}
+
+.articulo__entradilla {
+  color: var(--color);
+}
+
+.articulo__cuerpo > p:first-child::first-letter {
+  color: var(--color);
+}
+
+.imagen-circulo,
+.imagen-hexagono {
+  background: var(--color);
+}
+
+@media (max-width: 37.5em) {
+  :root {
+    --color: rgb(77, 75, 194);
+  }
+
+  .cabecera {
+    --color: yellow;
+  }
+}
